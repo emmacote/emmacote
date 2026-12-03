@@ -1,6 +1,6 @@
 - 👋 Hi, I’m @emmacote
-- 👀 I’m interested in using Python and Javascript to solve interesting problems.
-- 🌱 I’m currently updating my skillset via React.js and newer versions of other preferred libraries. (flask, sqlalchemy, ect)
+- 👀 I’m interested in using Python, Typescript, and Javascript to solve interesting problems.
+- 🌱 I’m currently updating my skillset to include Typescript, Vue.js, and Docker. My plan is to include that in with my existing skills in Python, Flask, SQLAlchemy, and MySQL. 
 - 📫 How to reach me emmacote950@gmail.com
 
 <!---
